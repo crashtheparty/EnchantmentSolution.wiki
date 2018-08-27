@@ -3,7 +3,7 @@
   # <                     Plugin by                      > #
   # <                   crashtheparty                    > #
   # +----------------------------------------------------+ #
-
+  
   custom_enchantments:
     soulbound:
       enabled: true
