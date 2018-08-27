@@ -1,4 +1,4 @@
-anvil:
+  anvil:
     name: '&9Anvil'
     mirror: '&f'
     rename: '&aRename Items'
@@ -55,4 +55,3 @@ anvil:
   items:
     stole-soulbound: You have stolen the player's soulbound items!
     soulbound-stolen: Your soulbound items have been stolen!
-  
