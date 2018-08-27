@@ -1,0 +1,57 @@
+anvil:
+  name: '&9Anvil'
+  mirror: '&f'
+  rename: '&aRename Items'
+  repair-cost: '&aLevel Cost: &9%repairCost%'
+  repair-cost-high: '&cLevel Cost: &9%repairCost%'
+  cannot-repair: '&cLevel Cost: &9Cannot Repair This Item'
+  combine: '&aCombine Items'
+  cannot-combine: '&cCan''t Combine Items'
+  cannot-rename: '&cCan''t Rename Items'
+  message-cannot-combine: You may not combine these items!
+table:
+  name: '&9Enchantment Table'
+  black-mirror: '&f'
+  red-mirror: '&f'
+  instructions-title: Enchantment Instructions.
+  instructions:
+  - Click items to put them on the left.
+  - You will see a list of books with the level
+  - ' and lapis needed to enchant.'
+  - Select a book to enchant.
+  - Select the item again to remove.
+  - You may see up to 4 items at a time.
+  generate-enchants-error: There was an error generating enchantments.
+  enchant-level: Level %level% Enchant.
+  enchant-level-lore:
+  - 'Lvl Req: %levelReq%.'
+  - 'Lvl Cost: %level%.'
+  level-fifty-disabled: Level 50 enchantments disabled.
+  level-fifty-lack: Requires 15 bookshelves around table.
+  lapis-cost-okay: '&aLapis Cost: %cost%'
+  lapis-cost-lack: '&cLapis Cost: %cost%'
+  level-cost-okay: '&aLevel Req: %levelReq%'
+  level-cost-lack: '&cLevel Req: %levelReq%'
+  item-enchant-name: '%name% Level %level% Enchants'
+  enchant-name: '%enchant%...'
+  lack-reqs: You do not meet the requirements to enchant this item.
+  lack-enchants: This item does not have enchantments generated.
+commands:
+  no-permission: '&cYou do not have permission to use this command!'
+  invalid-level: '%level% is not a valid level. Setting level to 1.'
+  level-too-low: Cannot set a negative or 0 level. Setting level to 1.
+  level-too-high: '%level% is too high of a level. Setting level to %maxLevel%.'
+  add-enchant: Enchantment with name %enchant% with level %level% has been added to
+    the item.
+  cannot-enchant-item: Enchantment does not work with this item.
+  too-many-enchants: This item has too many enchantments already.
+  enchant-fail: You must try to enchant an item.
+  enchant-not-found: Enchantment with name %enchant% not found.
+  enchant-not-specified: You must specify an enchantment.
+  enchant-removed: Enchantment with name %enchant% has been removed from the item.
+  enchant-remove-from-item: You must specify an enchantment.
+  reload: Config files have been reloaded. Please note that the enchantments.yml file
+    requires a server restart to take effect.
+items:
+  stole-soulbound: You have stolen the player's soulbound items!
+  soulbound-stolen: Your soulbound items have been stolen!
