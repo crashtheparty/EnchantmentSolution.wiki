@@ -7,3 +7,5 @@
 /removeenchant (requires enchantmentsolution.command.enchantremove): Removes the specified enchantment from the item in hand.
 
 /enchantunsafe (requires enchantmentsolution.command.enchantunsafe): Enchants the item in hand with a given enchantment and level. Allows illegal enchantments to be put on the item.
+
+/esreload (requires enchantmentsolution.command.enchantunsafe): Reloads the default, language, and fishing config files.
