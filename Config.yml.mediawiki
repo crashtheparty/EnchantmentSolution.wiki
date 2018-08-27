@@ -1,0 +1,36 @@
+Default Config:
+
+# +----------------------------------------------------+ #
+# <                Enchantment Solution                > #
+# <                     Plugin by                      > #
+# <                   crashtheparty                    > #
+# +----------------------------------------------------+ #
+
+
+# What to display in front of messages
+starter: '&8[&dEnchantment Solution&8]'
+
+# Max enchantments on each item. 0 allows infinite
+max_enchantments: 0
+
+# Greater numbers allow more anvil uses
+level_divisor: 4
+
+# Allow enchantments up to level 50
+level_50_enchants: true
+
+# Allow custom and/or high level enchants
+# to spawn in chests
+chest_loot: true
+
+# Allow custom and/or high level enchantments
+# to spawn on mobs
+mob_loot: true
+
+# Allow custom and/or high level enchantments
+# to appear while fishing
+fishing_loot: true
+
+# Allow custom and/or high level enchantments
+# to appear while fishing
+language_file: language.yml
