@@ -1,36 +1,49 @@
 Default Config:
 
-# +----------------------------------------------------+ #
-# <                Enchantment Solution                > #
-# <                     Plugin by                      > #
-# <                   crashtheparty                    > #
-# +----------------------------------------------------+ #
-
-
-# What to display in front of messages
-starter: '&8[&dEnchantment Solution&8]'
-
-# Max enchantments on each item. 0 allows infinite
-max_enchantments: 0
-
-# Greater numbers allow more anvil uses
-level_divisor: 4
-
-# Allow enchantments up to level 50
-level_50_enchants: true
-
-# Allow custom and/or high level enchants
-# to spawn in chests
-chest_loot: true
-
-# Allow custom and/or high level enchantments
-# to spawn on mobs
-mob_loot: true
-
-# Allow custom and/or high level enchantments
-# to appear while fishing
-fishing_loot: true
-
-# Allow custom and/or high level enchantments
-# to appear while fishing
-language_file: language.yml
+  # +----------------------------------------------------+ #
+  # <                Enchantment Solution                > #
+  # <                     Plugin by                      > #
+  # <                   crashtheparty                    > #
+  # +----------------------------------------------------+ #
+  
+  
+  
+  # What to display in front of messages
+  starter: '&8[&dEnchantment Solution&8]'
+  
+  # Max enchantments on each item. 0 allows infinite
+  max_enchantments: 0
+  
+  # Greater numbers allow more anvil uses
+  level_divisor: 4
+  
+  # Allow enchantments up to level 50
+  level_50_enchants: true
+  
+  # How disabling an enchantment in enchantments.yml or enchantments_advanced.yml will work.
+  # Options:
+  # vanish - removes enchantment from items
+  # visible - keeps enchantment on item, but custom effects will not work and anvil will remove enchant
+  # repairable - same as above but anvil will not remove enchant
+  disable_enchant_method: 'visible'
+  
+  # Use enchantments_advanced.yml as the enchantment config.
+  use_advanced_file: true
+  
+  # Allow custom and/or high level enchants to spawn in chests
+  chest_loot: true
+  
+  # Allow custom and/or high level enchantments to spawn on mobs
+  mob_loot: true
+  
+  # Allow custom and/or high level enchantments to appear while fishing
+  fishing_loot: true
+  
+  # The yml language file
+  language_file: 'language.yml'
+  
+  # Show helpful comments in the config files
+  use_comments: true
+  
+  # Check github for updates to the plugin
+  get_latest_version: true
