@@ -1,12 +1,4 @@
 Default Config:
-
-  # +----------------------------------------------------+ #
-  # <                Enchantment Solution                > #
-  # <                     Plugin by                      > #
-  # <                   crashtheparty                    > #
-  # +----------------------------------------------------+ #
-  
-  
   
   # What to display in front of messages
   starter: '&8[&dEnchantment Solution&8]'
