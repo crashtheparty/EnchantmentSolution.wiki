@@ -2,6 +2,8 @@ Each enchantment has a range of modified enchantment levels that will allow the 
 
 When calculating the level 30 enchantability, use the default modified levels to determine the modified level. When calculating the level 50 enchantability, add (lapis - 1) * 2 to the k value in the pseudo code in step one before calculating the final level. Min and max enchantability at the highest level for books and for gold armor is shown below as an estimate of the modified enchantment level range.
 
+**Note:** Custom variations of these tables can be created using the enchantment_advanced.yml config. Make sure use_advanced_file is set to true in config.yml before using. You can also modify the (lapis - 1) * 2 values using the lapis modifiers in enchantment_advanced.yml.
+
 | Level 30: | | | |
 | --- | --- | --- | --- |
 | | Book (Level 30) | High: 36 | Low: 26 | 
