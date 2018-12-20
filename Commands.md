@@ -8,4 +8,8 @@
 
 /enchantunsafe (requires enchantmentsolution.command.enchantunsafe): Enchants the item in hand with a given enchantment and level. Allows illegal enchantments to be put on the item.
 
-/esreload (requires enchantmentsolution.command.reload): Reloads the default, language, and fishing config files.
+/esreload (requires enchantmentsolution.command.reload): Reloads all config files and the language file.
+
+/esconfig (requires enchantmentsolution.command.edit): Modifies config files using in-game GUI.
+
+/esreset (requires enchantmentsolution.command.reset): Force closes all custom GUI inventories.
