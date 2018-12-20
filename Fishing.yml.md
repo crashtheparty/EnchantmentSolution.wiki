@@ -1,5 +1,4 @@
 Default File:
-  
   Enchantments_Rarity_30: 
       COMMON: 
           enchants: 
