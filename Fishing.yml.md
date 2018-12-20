@@ -1,4 +1,6 @@
 Default File:
+
+  #If level_50_enchants is set to false and use_advanced_file is set to false
   Enchantments_Rarity_30: 
       COMMON: 
           enchants: 
