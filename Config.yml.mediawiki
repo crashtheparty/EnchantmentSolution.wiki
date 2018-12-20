@@ -20,7 +20,7 @@ Default Config:
   disable_enchant_method: 'visible'
   
   # Use enchantments_advanced.yml as the enchantment config.
-  use_advanced_file: true
+  use_advanced_file: false
   
   # Allow custom and/or high level enchants to spawn in chests
   chest_loot: true
