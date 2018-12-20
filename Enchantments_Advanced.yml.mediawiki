@@ -1,0 +1,1009 @@
+Default File:
+  
+  # Enchantments will not be available unless the enchanting level is the set value or above
+  use_starting_level: true
+  default_enchantments: 
+      aqua_affinity: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          enchantability_constant: 15
+          enchantability_modifier: 0
+          enchantability_max_constant: 60
+          enchantability_start_level: 15
+          enchantability_max_level: 1
+          permissions: 
+              table: 
+                  level1: false
+              anvil: 
+                  level1: false
+      bane_of_arthropods: 
+          enabled: true
+          treasure: false
+          weight: 'uncommon'
+          enchantability_constant: -4
+          enchantability_modifier: 9
+          enchantability_max_constant: 18
+          enchantability_start_level: 1
+          enchantability_max_level: 6
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+                  level6: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+                  level6: false
+      blast_protection: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          enchantability_constant: -8
+          enchantability_modifier: 14
+          enchantability_max_constant: 19
+          enchantability_start_level: 1
+          enchantability_max_level: 4
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+      channeling: 
+          enabled: true
+          treasure: false
+          weight: 'very_rare'
+          enchantability_constant: 25
+          enchantability_modifier: 0
+          enchantability_max_constant: 75
+          enchantability_start_level: 1
+          enchantability_max_level: 1
+          permissions: 
+              table: 
+                  level1: false
+              anvil: 
+                  level1: false
+      binding_curse: 
+          enabled: true
+          treasure: true
+          weight: 'very_rare'
+          enchantability_constant: 25
+          enchantability_modifier: 0
+          enchantability_max_constant: 50
+          enchantability_start_level: 1
+          enchantability_max_level: 1
+          permissions: 
+              table: 
+                  level1: false
+              anvil: 
+                  level1: false
+      vanishing_curse: 
+          enabled: true
+          treasure: true
+          weight: 'very_rare'
+          enchantability_constant: 25
+          enchantability_modifier: 0
+          enchantability_max_constant: 50
+          enchantability_start_level: 1
+          enchantability_max_level: 1
+          permissions: 
+              table: 
+                  level1: false
+              anvil: 
+                  level1: false
+      depth_strider: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          enchantability_constant: 5
+          enchantability_modifier: 15
+          enchantability_max_constant: 25
+          enchantability_start_level: 10
+          enchantability_max_level: 3
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+      efficiency: 
+          enabled: true
+          treasure: false
+          weight: 'common'
+          enchantability_constant: -11
+          enchantability_modifier: 12
+          enchantability_max_constant: 45
+          enchantability_start_level: 1
+          enchantability_max_level: 6
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+                  level6: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+                  level6: false
+      feather_falling: 
+          enabled: true
+          treasure: false
+          weight: 'uncommon'
+          enchantability_constant: -7
+          enchantability_modifier: 12
+          enchantability_max_constant: 18
+          enchantability_start_level: 1
+          enchantability_max_level: 4
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+      fire_aspect: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          enchantability_constant: -25
+          enchantability_modifier: 30
+          enchantability_max_constant: 50
+          enchantability_start_level: 5
+          enchantability_max_level: 3
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+      fire_protection: 
+          enabled: true
+          treasure: false
+          weight: 'uncommon'
+          enchantability_constant: -8
+          enchantability_modifier: 15
+          enchantability_max_constant: 21
+          enchantability_start_level: 1
+          enchantability_max_level: 4
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+      flame: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          enchantability_constant: 35
+          enchantability_modifier: 0
+          enchantability_max_constant: 40
+          enchantability_start_level: 20
+          enchantability_max_level: 1
+          permissions: 
+              table: 
+                  level1: false
+              anvil: 
+                  level1: false
+      fortune: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          enchantability_constant: 7
+          enchantability_modifier: 11
+          enchantability_max_constant: 40
+          enchantability_start_level: 1
+          enchantability_max_level: 5
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+      frost_walker: 
+          enabled: true
+          treasure: true
+          weight: 'rare'
+          enchantability_constant: 5
+          enchantability_modifier: 15
+          enchantability_max_constant: 20
+          enchantability_start_level: 10
+          enchantability_max_level: 2
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+              anvil: 
+                  level1: false
+                  level2: false
+      impaling: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          enchantability_constant: -12
+          enchantability_modifier: 13
+          enchantability_max_constant: 20
+          enchantability_start_level: 1
+          enchantability_max_level: 6
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+                  level6: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+                  level6: false
+      infinity: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          enchantability_constant: 35
+          enchantability_modifier: 0
+          enchantability_max_constant: 40
+          enchantability_start_level: 20
+          enchantability_max_level: 1
+          permissions: 
+              table: 
+                  level1: false
+              anvil: 
+                  level1: false
+      knockback: 
+          enabled: true
+          treasure: false
+          weight: 'uncommon'
+          enchantability_constant: -15
+          enchantability_modifier: 20
+          enchantability_max_constant: 50
+          enchantability_start_level: 1
+          enchantability_max_level: 4
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+      looting: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          enchantability_constant: 7
+          enchantability_modifier: 11
+          enchantability_max_constant: 40
+          enchantability_start_level: 1
+          enchantability_max_level: 5
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+      loyalty: 
+          enabled: true
+          treasure: false
+          weight: 'uncommon'
+          enchantability_constant: 7
+          enchantability_modifier: 11
+          enchantability_max_constant: 40
+          enchantability_start_level: 1
+          enchantability_max_level: 2
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+              anvil: 
+                  level1: false
+                  level2: false
+      luck_of_the_sea: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          enchantability_constant: 7
+          enchantability_modifier: 11
+          enchantability_max_constant: 40
+          enchantability_start_level: 1
+          enchantability_max_level: 4
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+      lure: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          enchantability_constant: 7
+          enchantability_modifier: 11
+          enchantability_max_constant: 40
+          enchantability_start_level: 1
+          enchantability_max_level: 4
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+      mending: 
+          enabled: true
+          treasure: true
+          weight: 'rare'
+          enchantability_constant: 25
+          enchantability_modifier: 0
+          enchantability_max_constant: 75
+          enchantability_start_level: 20
+          enchantability_max_level: 1
+          permissions: 
+              table: 
+                  level1: false
+              anvil: 
+                  level1: false
+      power: 
+          enabled: true
+          treasure: false
+          weight: 'common'
+          enchantability_constant: -10
+          enchantability_modifier: 11
+          enchantability_max_constant: 25
+          enchantability_start_level: 1
+          enchantability_max_level: 6
+          permissions: 
+              table: 
+                  level1: true
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+                  level6: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+                  level6: false
+      projectile_protection: 
+          enabled: true
+          treasure: false
+          weight: 'uncommon'
+          enchantability_constant: -9
+          enchantability_modifier: 13
+          enchantability_max_constant: 19
+          enchantability_start_level: 1
+          enchantability_max_level: 4
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+      protection: 
+          enabled: true
+          treasure: false
+          weight: 'common'
+          enchantability_constant: -15
+          enchantability_modifier: 16
+          enchantability_max_constant: 35
+          enchantability_start_level: 1
+          enchantability_max_level: 4
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+      punch: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          enchantability_constant: -8
+          enchantability_modifier: 20
+          enchantability_max_constant: 25
+          enchantability_start_level: 1
+          enchantability_max_level: 3
+          permissions: 
+              table: 
+                  level1: true
+                  level2: false
+                  level3: false
+              anvil: 
+                  level1: false
+                  level2: true
+                  level3: false
+      respiration: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          enchantability_constant: -5
+          enchantability_modifier: 15
+          enchantability_max_constant: 30
+          enchantability_start_level: 1
+          enchantability_max_level: 3
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+      riptide: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          enchantability_constant: 7
+          enchantability_modifier: 11
+          enchantability_max_constant: 50
+          enchantability_start_level: 1
+          enchantability_max_level: 5
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+      sharpness: 
+          enabled: true
+          treasure: false
+          weight: 'common'
+          enchantability_constant: -12
+          enchantability_modifier: 13
+          enchantability_max_constant: 20
+          enchantability_start_level: 1
+          enchantability_max_level: 6
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+                  level6: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+                  level6: false
+      silk_touch: 
+          enabled: true
+          treasure: false
+          weight: 'very_rare'
+          enchantability_constant: 35
+          enchantability_modifier: 0
+          enchantability_max_constant: 50
+          enchantability_start_level: 20
+          enchantability_max_level: 1
+          permissions: 
+              table: 
+                  level1: false
+              anvil: 
+                  level1: false
+      smite: 
+          enabled: true
+          treasure: false
+          weight: 'uncommon'
+          enchantability_constant: -4
+          enchantability_modifier: 9
+          enchantability_max_constant: 18
+          enchantability_start_level: 1
+          enchantability_max_level: 6
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+                  level6: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+                  level6: false
+      sweeping_edge: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          enchantability_constant: -7
+          enchantability_modifier: 12
+          enchantability_max_constant: 26
+          enchantability_start_level: 1
+          enchantability_max_level: 3
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+      thorns: 
+          enabled: true
+          treasure: false
+          weight: 'very_rare'
+          enchantability_constant: 10
+          enchantability_modifier: 20
+          enchantability_max_constant: 50
+          enchantability_start_level: 20
+          enchantability_max_level: 3
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+      unbreaking: 
+          enabled: true
+          treasure: false
+          weight: 'uncommon'
+          enchantability_constant: -10
+          enchantability_modifier: 15
+          enchantability_max_constant: 40
+          enchantability_start_level: 1
+          enchantability_max_level: 5
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+  custom_enchantments: 
+      soulbound: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          display_name: 'Soulbound'
+          enchantability_constant: 40
+          enchantability_modifier: 0
+          enchantability_max_constant: 50
+          enchantability_start_level: 30
+          enchantability_max_level: 1
+          permissions: 
+              table: 
+                  level1: false
+              anvil: 
+                  level1: false
+      soul_reaper: 
+          enabled: true
+          treasure: false
+          weight: 'very_rare'
+          display_name: 'Soul Reaper'
+          enchantability_constant: 30
+          enchantability_modifier: 0
+          enchantability_max_constant: 50
+          enchantability_start_level: 25
+          enchantability_max_level: 1
+          permissions: 
+              table: 
+                  level1: false
+              anvil: 
+                  level1: false
+      shock_aspect: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          display_name: 'Shock Aspect'
+          enchantability_constant: -15
+          enchantability_modifier: 20
+          enchantability_max_constant: 50
+          enchantability_start_level: 5
+          enchantability_max_level: 3
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+      beheading: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          display_name: 'Beheading'
+          enchantability_constant: 10
+          enchantability_modifier: 20
+          enchantability_max_constant: 40
+          enchantability_start_level: 20
+          enchantability_max_level: 3
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+      knockup: 
+          enabled: true
+          treasure: false
+          weight: 'uncommon'
+          display_name: 'Knockup'
+          enchantability_constant: -15
+          enchantability_modifier: 20
+          enchantability_max_constant: 50
+          enchantability_start_level: 1
+          enchantability_max_level: 4
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+      life: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          display_name: 'Life'
+          enchantability_constant: -5
+          enchantability_modifier: 25
+          enchantability_max_constant: 30
+          enchantability_start_level: 10
+          enchantability_max_level: 3
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+      warp: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          display_name: 'Warp'
+          enchantability_constant: -5
+          enchantability_modifier: 20
+          enchantability_max_constant: 30
+          enchantability_start_level: 10
+          enchantability_max_level: 3
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+      exp_share: 
+          enabled: true
+          treasure: false
+          weight: 'uncommon'
+          display_name: 'Exp. Share'
+          enchantability_constant: 0
+          enchantability_modifier: 20
+          enchantability_max_constant: 40
+          enchantability_start_level: 1
+          enchantability_max_level: 3
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+      sniper: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          display_name: 'Sniper'
+          enchantability_constant: 12
+          enchantability_modifier: 18
+          enchantability_max_constant: 40
+          enchantability_start_level: 25
+          enchantability_max_level: 3
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+      telepathy: 
+          enabled: true
+          treasure: false
+          weight: 'very_rare'
+          display_name: 'Telepathy'
+          enchantability_constant: 65
+          enchantability_modifier: 0
+          enchantability_max_constant: 35
+          enchantability_start_level: 40
+          enchantability_max_level: 1
+          permissions: 
+              table: 
+                  level1: false
+              anvil: 
+                  level1: false
+      smeltery: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          display_name: 'Smeltery'
+          enchantability_constant: 40
+          enchantability_modifier: 0
+          enchantability_max_constant: 50
+          enchantability_start_level: 30
+          enchantability_max_level: 1
+          permissions: 
+              table: 
+                  level1: false
+              anvil: 
+                  level1: false
+      sacrifice: 
+          enabled: true
+          treasure: false
+          weight: 'very_rare'
+          display_name: 'Sacrifice'
+          enchantability_constant: 35
+          enchantability_modifier: 15
+          enchantability_max_constant: 40
+          enchantability_start_level: 30
+          enchantability_max_level: 2
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+              anvil: 
+                  level1: false
+                  level2: false
+      angler: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          display_name: 'Angler'
+          enchantability_constant: 0
+          enchantability_modifier: 10
+          enchantability_max_constant: 30
+          enchantability_start_level: 1
+          enchantability_max_level: 5
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+                  level4: false
+                  level5: false
+      fried: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          display_name: 'Fried'
+          enchantability_constant: 40
+          enchantability_modifier: 0
+          enchantability_max_constant: 40
+          enchantability_start_level: 30
+          enchantability_max_level: 1
+          permissions: 
+              table: 
+                  level1: false
+              anvil: 
+                  level1: false
+      frequent_flyer: 
+          enabled: true
+          treasure: false
+          weight: 'very_rare'
+          display_name: 'Frequent Flyer'
+          enchantability_constant: 20
+          enchantability_modifier: 15
+          enchantability_max_constant: 40
+          enchantability_start_level: 30
+          enchantability_max_level: 3
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+      tank: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          display_name: 'Tank'
+          enchantability_constant: 10
+          enchantability_modifier: 20
+          enchantability_max_constant: 40
+          enchantability_start_level: 20
+          enchantability_max_level: 3
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+      brine: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          display_name: 'Brine'
+          enchantability_constant: 30
+          enchantability_modifier: 0
+          enchantability_max_constant: 70
+          enchantability_start_level: 25
+          enchantability_max_level: 1
+          permissions: 
+              table: 
+                  level1: false
+              anvil: 
+                  level1: false
+      magma_walker: 
+          enabled: true
+          treasure: true
+          weight: 'rare'
+          display_name: 'Magma Walker'
+          enchantability_constant: 5
+          enchantability_modifier: 15
+          enchantability_max_constant: 20
+          enchantability_start_level: 30
+          enchantability_max_level: 2
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+              anvil: 
+                  level1: false
+                  level2: false
+      drowned: 
+          enabled: true
+          treasure: false
+          weight: 'rare'
+          display_name: 'Drowned'
+          enchantability_constant: 10
+          enchantability_modifier: 20
+          enchantability_max_constant: 30
+          enchantability_start_level: 20
+          enchantability_max_level: 3
+          permissions: 
+              table: 
+                  level1: false
+                  level2: false
+                  level3: false
+              anvil: 
+                  level1: false
+                  level2: false
+                  level3: false
+  
+  # Enchanting with higher amounts of lapis give higher enchantability
+  use_lapis_modifier: true
+  lapis_modifiers: 
+  
+  # Extra enchantability: (lapis + constant) * modifier
+      constant: -1
+      modifier: 2
+  
+  # Chance of multiple enchantments on one item. Lower value = more enchantments.
+  multi_enchant_divisor: 75.0
+  
+  # Use the permission system per player for all enchantments.
+  # Permissions use the system "enchantmentsolution.<enchant_name>.<type>.level<int>"
+  # enchant_name: Enchantment name as used below
+  # type: either table (for enchanting items) or anvil (for combining items)
+  # int: the enchantment level
+  # Override permission: enchantmentsolution.permissions.ignore
+  use_permissions: true
+  
